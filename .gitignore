@@ -1,0 +1,41 @@
+# Dependencies
+node_modules/
+
+# Cesium files copied in by npm install (scripts/copy-cesium.mjs)
+ui/cesium/
+
+# Rust / Tauri build output
+src-tauri/target/
+src-tauri/gen/
+target/
+
+# Built packages
+*.deb
+*.rpm
+*.AppImage
+*.dmg
+*.msi
+*.exe
+
+# Secrets and local settings (the Cesium token lives in ~/.config, never here)
+.env
+.env.*
+settings.json
+*token*
+*secret*
+*.pem
+*.key
+
+# Logs and test output
+*.log
+npm-debug.log*
+shots*/
+testkit/
+
+# Editor and OS clutter
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
