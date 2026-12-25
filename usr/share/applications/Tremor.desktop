@@ -1,0 +1,9 @@
+[Desktop Entry]
+Categories=Utility;
+Comment=Live earthquakes on a satellite globe
+Exec=tremor
+StartupWMClass=tremor
+Icon=tremor
+Name=Tremor
+Terminal=false
+Type=Application
